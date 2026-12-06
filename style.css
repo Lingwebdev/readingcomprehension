@@ -1,0 +1,35 @@
+* { box-sizing: border-box; }
+:root { font-family: Arial, "Noto Sans SC", "Microsoft YaHei", sans-serif; color: #172033; background: #f3f6fb; }
+body { margin: 0; }
+.page-header { padding: 24px 5%; background: #183153; color: white; }
+.page-header h1 { margin: 0 0 10px; font-size: clamp(2rem, 3.5vw, 3rem); }
+.page-header p { margin: 0; font-size: clamp(1.15rem, 1.8vw, 1.4rem); }
+main { width: min(1200px, 94%); margin: 24px auto 48px; display: grid; gap: 24px; }
+.panel { background: white; border-radius: 14px; padding: clamp(16px, 2.5vw, 28px); box-shadow: 0 4px 18px #1b355010; }
+h2 { margin: 0 0 22px; color: #183153; font-size: clamp(1.6rem, 2.5vw, 2.1rem); }
+.reading-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.headings { font-weight: 700; color: #53627a; padding: 0 16px 12px; border-bottom: 2px solid #e6ebf2; font-size: clamp(1.15rem, 1.8vw, 1.4rem); }
+.sentence-row { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; padding: 15px 14px; border-left: 5px solid var(--sentence-color); background: color-mix(in srgb, var(--sentence-color) 8%, white); border-radius: 8px; margin-top: 10px; line-height: 1.65; font-size: clamp(1.25rem, 1.8vw, 1.65rem); }
+.sentence-row .english { color: var(--sentence-color); font-weight: 600; }
+.sentence-row .chinese { color: var(--sentence-color); }
+.vocab-group { margin-top: 24px; }
+.vocab-group h3 { margin: 0 0 12px; padding: 12px 14px; background: #eaf0f8; border-radius: 8px; color: #183153; text-transform: capitalize; font-size: clamp(1.35rem, 2vw, 1.7rem); }
+.vocab-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 8px 18px; }
+.vocab-row { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 14px; padding: 14px 12px; border-bottom: 1px solid #edf0f5; font-size: clamp(1.2rem, 1.7vw, 1.5rem); }
+.word { font-weight: 600; overflow-wrap: anywhere; }
+.meaning-area { display: flex; align-items: center; gap: 8px; }
+.meaning { color: #17624d; }
+button { border: 0; border-radius: 7px; padding: 8px 12px; background: #2563a6; color: white; font-size: clamp(1rem, 1.4vw, 1.2rem); cursor: pointer; white-space: nowrap; }
+button:hover { background: #174b82; }
+button:focus-visible { outline: 3px solid #f4b942; outline-offset: 2px; }
+@media (max-width: 700px) {
+  .reading-grid, .sentence-row { grid-template-columns: 1fr; gap: 6px; }
+  .headings div:last-child { display: none; }
+  .sentence-row { padding: 13px; }
+  .vocab-grid { grid-template-columns: 1fr; }
+  .vocab-row { grid-template-columns: 1fr 1fr; }
+}
+.translation-controls { display: flex; justify-content: flex-end; margin: 0 0 14px; }
+.vocab-heading { display: flex; align-items: center; justify-content: space-between; gap: 14px; margin-bottom: 12px; padding: 12px 14px; background: #eaf0f8; border-radius: 8px; }
+.vocab-heading h3 { margin: 0; padding: 0; background: transparent; }
+.vocab-heading button { flex-shrink: 0; }

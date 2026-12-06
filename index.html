@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reading Comprehension</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="page-header">
+    <h1 id="page-title">Reading Comprehension</h1>
+    <p>Read each sentence with its Chinese translation, then review the vocabulary.</p>
+  </header>
+  <main>
+    <section class="panel reading-panel">
+      <h2>Reading Text</h2>
+      <div class="translation-controls"><button id="translation-toggle" type="button" aria-expanded="true">Hide Chinese translations</button></div>
+      <div class="reading-grid headings"><div>English</div><div>中文翻译</div></div>
+      <div id="sentences" class="sentence-list"></div>
+    </section>
+    <section class="panel vocabulary-panel">
+      <h2>Vocabulary by Part of Speech</h2>
+      <div id="vocabulary"></div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,707 @@
+{
+  "title": "The Reunion of Hannah and Will",
+  "text": "On February 17th, the Clermont County Animal Shelter, Ohio, shared a story. A woman met with her missing dog Will again.\n\nWhile checking out the shelter’s post forwarded by friends in her community, Hannah saw a dog named Rome that was to be available at the shelter’s weekend adoption event and that dog looked quite familiar.\n\nHannah explained in her post that Will, a six-year-old, went missing from her home in 2019. Although her family looked everywhere, they couldn’t locate their missing baby.\n\nA shelter volunteer said, “Just yesterday we received a message accompanied by photos with a detailed description of Will’s appearance in the hope that the dog brought to our shelter and renamed Rome was actually Will!” But Rome was scheduled to be at the Take Me Home event today! Learning this, the volunteer, in a bit of panic, quickly sent a message back that Rome would be at the event! “We would love this family to be reunited and we just had to know whether this was Will after all these years!”\n\nIt turned out a big yes. The volunteer continued, “The heart-warming story serves as a reminder of the incredible impact that the Internet can have in bringing communities together, especially in times of need. Thank you all for sharing Will’s post.”\n\nIt was nothing short of a wonder and we are sure Hannah and her family are excited to have their dog back!",
+  "text_chinese": "汉娜与威尔的重逢",
+  "sentences": [
+    {
+      "english": "On February 17th, the Clermont County Animal Shelter, Ohio, shared a story.",
+      "chinese": "2月17日，俄亥俄州克莱蒙县动物收容所分享了一个故事。"
+    },
+    {
+      "english": "A woman met with her missing dog Will again.",
+      "chinese": "一位女士再次与她失踪的狗威尔重逢。"
+    },
+    {
+      "english": "While checking out the shelter’s post forwarded by friends in her community, Hannah saw a dog named Rome that was to be available at the shelter’s weekend adoption event and that dog looked quite familiar.",
+      "chinese": "汉娜查看了社区朋友转发的收容所帖子时，看到一只名叫罗姆的狗。它将在收容所周末的领养活动中开放领养，而且那只狗看起来相当眼熟。"
+    },
+    {
+      "english": "Hannah explained in her post that Will, a six-year-old, went missing from her home in 2019.",
+      "chinese": "汉娜在帖子中解释说，六岁的威尔于2019年从她家走失。"
+    },
+    {
+      "english": "Although her family looked everywhere, they couldn’t locate their missing baby.",
+      "chinese": "尽管她的家人到处寻找，还是没能找到他们失踪的宝贝。"
+    },
+    {
+      "english": "A shelter volunteer said, “Just yesterday we received a message accompanied by photos with a detailed description of Will’s appearance in the hope that the dog brought to our shelter and renamed Rome was actually Will!”",
+      "chinese": "一名收容所志愿者说：“就在昨天，我们收到一条消息，附有照片以及对威尔外貌的详细描述，希望送到我们收容所并被重新命名为罗姆的那只狗实际上就是威尔！”"
+    },
+    {
+      "english": "But Rome was scheduled to be at the Take Me Home event today!",
+      "chinese": "但罗姆原定今天参加“带我回家”活动！"
+    },
+    {
+      "english": "Learning this, the volunteer, in a bit of panic, quickly sent a message back that Rome would be at the event!",
+      "chinese": "得知这一情况后，志愿者有些慌张，迅速回复消息说罗姆会参加活动！"
+    },
+    {
+      "english": "“We would love this family to be reunited and we just had to know whether this was Will after all these years!”",
+      "chinese": "“我们非常希望这个家庭能够团聚；这么多年过去了，我们一定要弄清楚这到底是不是威尔！”"
+    },
+    {
+      "english": "It turned out a big yes.",
+      "chinese": "结果答案是肯定的。"
+    },
+    {
+      "english": "The volunteer continued, “The heart-warming story serves as a reminder of the incredible impact that the Internet can have in bringing communities together, especially in times of need.",
+      "chinese": "志愿者接着说：“这个暖心的故事提醒我们，互联网能够在凝聚社区方面产生令人难以置信的影响，尤其是在人们需要帮助的时候。"
+    },
+    {
+      "english": "Thank you all for sharing Will’s post.”",
+      "chinese": "感谢大家分享威尔的帖子。”"
+    },
+    {
+      "english": "It was nothing short of a wonder and we are sure Hannah and her family are excited to have their dog back!",
+      "chinese": "这简直是个奇迹，我们相信汉娜和她的家人一定很高兴能让他们的狗狗回家！"
+    }
+  ],
+  "vocabulary_by_part_of_speech": {
+    "nouns": [
+      {
+        "word": "adoption",
+        "chinese": "领养"
+      },
+      {
+        "word": "appearance",
+        "chinese": "外貌"
+      },
+      {
+        "word": "baby",
+        "chinese": "宝贝；婴儿"
+      },
+      {
+        "word": "bit",
+        "chinese": "一点"
+      },
+      {
+        "word": "communities",
+        "chinese": "社区（复数）"
+      },
+      {
+        "word": "community",
+        "chinese": "社区"
+      },
+      {
+        "word": "county",
+        "chinese": "县"
+      },
+      {
+        "word": "description",
+        "chinese": "描述"
+      },
+      {
+        "word": "dog",
+        "chinese": "狗"
+      },
+      {
+        "word": "event",
+        "chinese": "活动"
+      },
+      {
+        "word": "family",
+        "chinese": "家庭"
+      },
+      {
+        "word": "February",
+        "chinese": "二月"
+      },
+      {
+        "word": "friend",
+        "chinese": "朋友"
+      },
+      {
+        "word": "Hannah",
+        "chinese": "汉娜"
+      },
+      {
+        "word": "home",
+        "chinese": "家"
+      },
+      {
+        "word": "hope",
+        "chinese": "希望"
+      },
+      {
+        "word": "impact",
+        "chinese": "影响"
+      },
+      {
+        "word": "Internet",
+        "chinese": "互联网"
+      },
+      {
+        "word": "message",
+        "chinese": "消息"
+      },
+      {
+        "word": "Ohio",
+        "chinese": "俄亥俄州"
+      },
+      {
+        "word": "panic",
+        "chinese": "恐慌"
+      },
+      {
+        "word": "photo",
+        "chinese": "照片"
+      },
+      {
+        "word": "post",
+        "chinese": "帖子"
+      },
+      {
+        "word": "reminder",
+        "chinese": "提醒"
+      },
+      {
+        "word": "Rome",
+        "chinese": "罗姆（狗名）"
+      },
+      {
+        "word": "shelter",
+        "chinese": "收容所"
+      },
+      {
+        "word": "story",
+        "chinese": "故事"
+      },
+      {
+        "word": "time",
+        "chinese": "时间"
+      },
+      {
+        "word": "volunteer",
+        "chinese": "志愿者"
+      },
+      {
+        "word": "weekend",
+        "chinese": "周末"
+      },
+      {
+        "word": "Will",
+        "chinese": "威尔（狗名）"
+      },
+      {
+        "word": "woman",
+        "chinese": "女士"
+      },
+      {
+        "word": "wonder",
+        "chinese": "奇迹"
+      },
+      {
+        "word": "year",
+        "chinese": "年"
+      }
+    ],
+    "verbs": [
+      {
+        "word": "accompanied",
+        "chinese": "附有；陪伴"
+      },
+      {
+        "word": "are",
+        "chinese": "是"
+      },
+      {
+        "word": "available",
+        "chinese": "可获得的；可领养的"
+      },
+      {
+        "word": "back",
+        "chinese": "回去；回来"
+      },
+      {
+        "word": "be",
+        "chinese": "是；成为"
+      },
+      {
+        "word": "bringing",
+        "chinese": "带来；使……聚集"
+      },
+      {
+        "word": "brought",
+        "chinese": "带来"
+      },
+      {
+        "word": "can",
+        "chinese": "能够"
+      },
+      {
+        "word": "checking",
+        "chinese": "查看"
+      },
+      {
+        "word": "continued",
+        "chinese": "继续"
+      },
+      {
+        "word": "explained",
+        "chinese": "解释"
+      },
+      {
+        "word": "forwarded",
+        "chinese": "转发"
+      },
+      {
+        "word": "had",
+        "chinese": "不得不；有"
+      },
+      {
+        "word": "have",
+        "chinese": "有；能够"
+      },
+      {
+        "word": "know",
+        "chinese": "知道"
+      },
+      {
+        "word": "locate",
+        "chinese": "找到"
+      },
+      {
+        "word": "looked",
+        "chinese": "看起来；看"
+      },
+      {
+        "word": "love",
+        "chinese": "希望；喜爱"
+      },
+      {
+        "word": "met",
+        "chinese": "遇见；重逢"
+      },
+      {
+        "word": "missing",
+        "chinese": "失踪的"
+      },
+      {
+        "word": "named",
+        "chinese": "名叫"
+      },
+      {
+        "word": "received",
+        "chinese": "收到"
+      },
+      {
+        "word": "renamed",
+        "chinese": "重新命名"
+      },
+      {
+        "word": "reunited",
+        "chinese": "团聚"
+      },
+      {
+        "word": "said",
+        "chinese": "说"
+      },
+      {
+        "word": "saw",
+        "chinese": "看见"
+      },
+      {
+        "word": "scheduled",
+        "chinese": "安排；预定"
+      },
+      {
+        "word": "sent",
+        "chinese": "发送"
+      },
+      {
+        "word": "serves",
+        "chinese": "起……作用"
+      },
+      {
+        "word": "shared",
+        "chinese": "分享"
+      },
+      {
+        "word": "sharing",
+        "chinese": "分享"
+      },
+      {
+        "word": "turned",
+        "chinese": "变得；结果是"
+      },
+      {
+        "word": "was",
+        "chinese": "是；处于"
+      },
+      {
+        "word": "went",
+        "chinese": "去；变得"
+      },
+      {
+        "word": "would",
+        "chinese": "将；会"
+      }
+    ],
+    "adjectives": [
+      {
+        "word": "big",
+        "chinese": "大的"
+      },
+      {
+        "word": "detailed",
+        "chinese": "详细的"
+      },
+      {
+        "word": "excited",
+        "chinese": "兴奋的"
+      },
+      {
+        "word": "familiar",
+        "chinese": "熟悉的"
+      },
+      {
+        "word": "heart-warming",
+        "chinese": "暖心的"
+      },
+      {
+        "word": "incredible",
+        "chinese": "难以置信的"
+      },
+      {
+        "word": "little",
+        "chinese": "少量的；小的"
+      },
+      {
+        "word": "missing",
+        "chinese": "失踪的"
+      },
+      {
+        "word": "short",
+        "chinese": "短的；简直"
+      },
+      {
+        "word": "six-year-old",
+        "chinese": "六岁的"
+      },
+      {
+        "word": "sure",
+        "chinese": "确信的"
+      }
+    ],
+    "adverbs": [
+      {
+        "word": "actually",
+        "chinese": "实际上"
+      },
+      {
+        "word": "again",
+        "chinese": "再次"
+      },
+      {
+        "word": "all",
+        "chinese": "所有；都"
+      },
+      {
+        "word": "especially",
+        "chinese": "尤其"
+      },
+      {
+        "word": "everywhere",
+        "chinese": "到处"
+      },
+      {
+        "word": "just",
+        "chinese": "刚刚；只是"
+      },
+      {
+        "word": "out",
+        "chinese": "出来；结果"
+      },
+      {
+        "word": "quickly",
+        "chinese": "迅速地"
+      },
+      {
+        "word": "quite",
+        "chinese": "相当"
+      },
+      {
+        "word": "today",
+        "chinese": "今天"
+      },
+      {
+        "word": "together",
+        "chinese": "一起"
+      },
+      {
+        "word": "yesterday",
+        "chinese": "昨天"
+      }
+    ],
+    "pronouns": [
+      {
+        "word": "all",
+        "chinese": "所有；都"
+      },
+      {
+        "word": "her",
+        "chinese": "她的；她"
+      },
+      {
+        "word": "it",
+        "chinese": "它"
+      },
+      {
+        "word": "our",
+        "chinese": "我们的"
+      },
+      {
+        "word": "she",
+        "chinese": "她"
+      },
+      {
+        "word": "that",
+        "chinese": "那个；引导从句"
+      },
+      {
+        "word": "their",
+        "chinese": "他们的"
+      },
+      {
+        "word": "they",
+        "chinese": "他们"
+      },
+      {
+        "word": "this",
+        "chinese": "这；这个"
+      },
+      {
+        "word": "we",
+        "chinese": "我们"
+      },
+      {
+        "word": "who",
+        "chinese": "谁；……的人"
+      },
+      {
+        "word": "you",
+        "chinese": "你；你们"
+      }
+    ],
+    "determiners": [
+      {
+        "word": "a",
+        "chinese": "一（个）"
+      },
+      {
+        "word": "all",
+        "chinese": "所有；都"
+      },
+      {
+        "word": "an",
+        "chinese": "一（个）"
+      },
+      {
+        "word": "her",
+        "chinese": "她的；她"
+      },
+      {
+        "word": "that",
+        "chinese": "那个；引导从句"
+      },
+      {
+        "word": "the",
+        "chinese": "这；那（定冠词）"
+      },
+      {
+        "word": "their",
+        "chinese": "他们的"
+      },
+      {
+        "word": "these",
+        "chinese": "这些"
+      },
+      {
+        "word": "this",
+        "chinese": "这；这个"
+      }
+    ],
+    "prepositions": [
+      {
+        "word": "after",
+        "chinese": "在……之后"
+      },
+      {
+        "word": "at",
+        "chinese": "在"
+      },
+      {
+        "word": "by",
+        "chinese": "被；通过"
+      },
+      {
+        "word": "for",
+        "chinese": "为了；对于"
+      },
+      {
+        "word": "from",
+        "chinese": "从"
+      },
+      {
+        "word": "in",
+        "chinese": "在……里面；在……期间"
+      },
+      {
+        "word": "of",
+        "chinese": "……的"
+      },
+      {
+        "word": "on",
+        "chinese": "在……上；关于"
+      },
+      {
+        "word": "to",
+        "chinese": "到；向"
+      },
+      {
+        "word": "with",
+        "chinese": "和；带有"
+      }
+    ],
+    "conjunctions": [
+      {
+        "word": "although",
+        "chinese": "尽管"
+      },
+      {
+        "word": "and",
+        "chinese": "和；并且"
+      },
+      {
+        "word": "as",
+        "chinese": "作为；如同"
+      },
+      {
+        "word": "but",
+        "chinese": "但是"
+      },
+      {
+        "word": "that",
+        "chinese": "那个；引导从句"
+      },
+      {
+        "word": "whether",
+        "chinese": "是否"
+      },
+      {
+        "word": "while",
+        "chinese": "当……时；而"
+      }
+    ],
+    "interjections": [
+      {
+        "word": "thank",
+        "chinese": "感谢"
+      }
+    ],
+    "proper_nouns": [
+      {
+        "word": "Animal",
+        "chinese": "动物"
+      },
+      {
+        "word": "Clermont",
+        "chinese": "克莱蒙"
+      },
+      {
+        "word": "County",
+        "chinese": "县"
+      },
+      {
+        "word": "Home",
+        "chinese": "家"
+      },
+      {
+        "word": "Me",
+        "chinese": "我"
+      },
+      {
+        "word": "Take",
+        "chinese": "带；拿"
+      }
+    ],
+    "other": [
+      {
+        "word": "17th",
+        "chinese": "17日"
+      },
+      {
+        "word": "2019",
+        "chinese": "2019年"
+      },
+      {
+        "word": "although",
+        "chinese": "尽管"
+      },
+      {
+        "word": "but",
+        "chinese": "但是"
+      },
+      {
+        "word": "couldn’t",
+        "chinese": "不能；没能"
+      },
+      {
+        "word": "friends",
+        "chinese": "朋友们"
+      },
+      {
+        "word": "it",
+        "chinese": "它"
+      },
+      {
+        "word": "just",
+        "chinese": "刚刚；只是"
+      },
+      {
+        "word": "learning",
+        "chinese": "得知；学习"
+      },
+      {
+        "word": "need",
+        "chinese": "需要"
+      },
+      {
+        "word": "nothing",
+        "chinese": "没有什么"
+      },
+      {
+        "word": "on",
+        "chinese": "在"
+      },
+      {
+        "word": "photos",
+        "chinese": "照片"
+      },
+      {
+        "word": "shelter’s",
+        "chinese": "收容所的"
+      },
+      {
+        "word": "thank",
+        "chinese": "感谢"
+      },
+      {
+        "word": "times",
+        "chinese": "时候；时期"
+      },
+      {
+        "word": "while",
+        "chinese": "当……时"
+      },
+      {
+        "word": "years",
+        "chinese": "年（复数）"
+      },
+      {
+        "word": "yes",
+        "chinese": "是；肯定"
+      }
+    ]
+  }
+}
